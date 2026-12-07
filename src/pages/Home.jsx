@@ -17,7 +17,7 @@ function Home() {
           src="/Screenshot%202026-12-06%20171920.png"
         />
         <figcaption>
-          Figure 1. A student in a dorm room reacting to recurring noise.
+          Figure 1. A sarcastic social media post, regarding college dorm noise
         </figcaption>
       </figure>
 
