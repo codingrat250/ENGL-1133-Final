@@ -1,32 +1,23 @@
+import WorksCited from '../components/WorksCited'
+
 function Home() {
   return (
     <>
       <section className="intro" aria-labelledby="page-title">
-        <p className="eyebrow">A closer look at campus sound</p>
+        <p className="eyebrow">How to solve first-year noise challenges?</p>
         <h1 id="page-title">Noise Pollution at School</h1>
         <p className="intro-copy">
-          Add a short introduction here to explain your topic and invite
-          readers into your argument.
+          This website acts as an exploratory platform to examine the issue of noise pollution on campus and its impact on students.
         </p>
       </section>
 
       <figure className="feature-figure">
-        <div
-          aria-label="Image placeholder. Replace this area with a photo related to your topic."
-          className="image-placeholder"
-          role="img"
-        >
-          <span className="image-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48">
-              <rect x="5" y="8" width="38" height="32" rx="2" />
-              <circle cx="17" cy="19" r="3" />
-              <path d="m8 36 11-11 7 7 5-5 9 9" />
-            </svg>
-          </span>
-          <span>Replace with a photo that supports your topic</span>
-        </div>
+        <img
+          alt="A student lies awake on a dorm bed beneath the text, “POV: You’re in the dorms and you hear this everyday and night.”"
+          src="/Screenshot%202026-12-06%20171920.png"
+        />
         <figcaption>
-          Image credit: Add the creator, title, and source for your image.
+          Figure 1. A student in a dorm room reacting to recurring noise.
         </figcaption>
       </figure>
 
@@ -38,7 +29,7 @@ function Home() {
             <span className="card-number">01</span>
             <span className="card-title">The Issue</span>
             <span className="card-description">
-              Introduce the problem and why it matters.
+              Click here to learn about the issue happening at Cal Poly.
             </span>
             <span className="card-link">Read this section &rarr;</span>
           </a>
@@ -46,7 +37,7 @@ function Home() {
             <span className="card-number">02</span>
             <span className="card-title">Research</span>
             <span className="card-description">
-              Share evidence, sources, and what they reveal.
+              Click here to see how past research explores the issue of noise pollution and its effects.
             </span>
             <span className="card-link">Read this section &rarr;</span>
           </a>
@@ -54,38 +45,14 @@ function Home() {
             <span className="card-number">03</span>
             <span className="card-title">The Solution</span>
             <span className="card-description">
-              Explain your proposed action and its impact.
+              Click here to learn about potential solutions to solving disruptive noise issues.
             </span>
             <span className="card-link">Read this section &rarr;</span>
           </a>
         </div>
       </section>
 
-      <section className="sources article-content" id="sources">
-        <p className="eyebrow">References</p>
-        <h2>Sources</h2>
-        <p className="source-instructions">
-          Replace these sample links with the sources you cite in your project.
-          Add or remove entries as needed.
-        </p>
-        <ul className="source-list">
-          <li>
-            <a href="https://example.com" rel="noreferrer" target="_blank">
-              Add source title and link here
-            </a>
-          </li>
-          <li>
-            <a href="https://example.com" rel="noreferrer" target="_blank">
-              Add another source title and link here
-            </a>
-          </li>
-          <li>
-            <a href="https://example.com" rel="noreferrer" target="_blank">
-              Add another source title and link here
-            </a>
-          </li>
-        </ul>
-      </section>
+      <WorksCited />
     </>
   )
 }

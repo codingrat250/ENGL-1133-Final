@@ -50,7 +50,7 @@ function SiteLayout({ children, currentPage }) {
       </header>
 
       <nav className="topic-tabs" aria-label="Project topics">
-        {pages.slice(1).map((page) => (
+        {pages.map((page) => (
           <a
             aria-current={currentPage === page.id ? 'page' : undefined}
             className={currentPage === page.id ? 'active' : ''}
